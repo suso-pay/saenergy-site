@@ -3,10 +3,10 @@
 const t = (h, m = 0) => h * 60 + m;
 const stations = [
   { name: '수소충전소 평화', photo: 'pyeonghwa', since: '2021년부터 운영', hours: '08:00 – 20:00', note: '연중무휴, 평화주유소와 같은 자리', addr: '경기 평택시 현덕면 서해로 504', tel: '031-681-0094', open: [[t(8), t(20)]], off: [] },
-  { name: '이천 덕평', photo: 'deokpyeong', since: '2024년 8월 12일부터 운영', hours: '08:00 – 19:00', note: '점심 12:00 – 13:00, 수요일 휴무', addr: '경기 이천시 마장면 각평리 산21-3 (덕평휴게소 강릉 방향)<br>국도로 오실 때: 이천시 호법면 단천리 4-2', query: '덕평휴게소 강릉방향 수소충전소', open: [[t(8), t(12)], [t(13), t(19)]], off: [3] },
-  { name: '서울 강동', photo: 'gangdong', since: '2026년 11월부터 운영', hours: '05:30 – 20:00', note: '<strong>승용차 충전은 09:30에 시작합니다</strong><br>상용차·버스 05:30 – 09:30<br>승용차 09:30 – 20:00<br>매주 일요일 휴무', openLabel: '지금 승용차 중심 충전', addr: '서울 강동구 상일동 443-9', early: t(5, 30), open: [[t(9, 30), t(20)]], off: [0] },
+  { name: '이천 덕평', photo: 'deokpyeong', since: '2024년 8월 12일부터 운영', hours: '08:00 – 19:00', note: '점심 12:00 – 13:00, 수요일 휴무', addr: '경기 이천시 마장면 각평리 산21-3 (덕평휴게소 강릉 방향)<br>국도로 오실 때: 이천시 호법면 단천리 4-2', query: '덕평휴게소 강릉방향 수소충전소', tel: '031-638-8114', open: [[t(8), t(12)], [t(13), t(19)]], off: [3] },
+  { name: '서울 강동', photo: 'gangdong', since: '2026년 11월부터 운영', hours: '05:30 – 20:00', note: '<strong>승용차 충전은 09:30에 시작합니다</strong><br>상용차·버스 05:30 – 09:30<br>승용차 09:30 – 20:00<br>매주 일요일 휴무', openLabel: '지금 승용차 중심 충전', addr: '서울 강동구 상일동 443-9', tel: '02-3013-3220', early: t(5, 30), open: [[t(9, 30), t(20)]], off: [0] },
   // 개소하면 soon 을 지우고 hours, note, open, off 를 채운다
-  { name: '평택 동방', photo: 'dongbang', since: '', soon: true, hours: '2027년 1월 개소', note: '', addr: '경기 평택시 신장동 75-1', open: [], off: [] },
+  { name: '평택 동방', photo: 'dongbang', since: '', soon: true, hours: '2027년 1월 개소', note: '', addr: '경기 평택시 신장동 75-1', tel: '031-666-2747', open: [], off: [] },
 ];
 
 function state(s) {
